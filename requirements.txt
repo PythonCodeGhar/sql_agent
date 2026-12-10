@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-groq
+SQLAlchemy
+SpeechRecognition
+fastapi
+uvicorn[standard]
+python-multipart
+sounddevice
